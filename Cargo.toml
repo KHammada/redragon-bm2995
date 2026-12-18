@@ -1,0 +1,12 @@
+[package]
+name = "redragon-bm2995"
+version = "0.1.0"
+edition = "2024"
+description = "Configure DPI, lighting and buttons of the Redragon BM-2995 mouse"
+license = "MIT"
+repository = "https://github.com/KHammada/redragon-bm2995"
+readme = "README.md"
+
+[dependencies]
+gtk4 = { version = "0.11.5", features = ["v4_10"] }
+libadwaita = { version = "0.9.2", features = ["v1_5"] }
