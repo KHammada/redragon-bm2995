@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.khammada.RedragonBm2995</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Redragon BM-2995</name>
+  <summary>Configure the Redragon BM-2995 mouse</summary>
+  <description>
+    <p>Change DPI stages, lighting and button assignments of the Redragon BM-2995 mouse, wired or through the 2.4G dongle.</p>
+  </description>
+  <developer id="io.github.khammada"><name>Karam</name></developer>
+  <url type="homepage">https://github.com/KHammada/redragon-bm2995</url>
+  <url type="bugtracker">https://github.com/KHammada/redragon-bm2995/issues</url>
+  <url type="vcs-browser">https://github.com/KHammada/redragon-bm2995</url>
+  <launchable type="desktop-id">io.github.khammada.RedragonBm2995.desktop</launchable>
+  <provides><binary>redragon-bm2995</binary></provides>
+  <requires><display_length compare="ge">360</display_length></requires>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-18"/>
+  </releases>
+</component>

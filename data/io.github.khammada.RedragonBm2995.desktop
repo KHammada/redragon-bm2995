@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Redragon BM-2995
+Comment=Configure DPI, lighting and buttons of the Redragon BM-2995 mouse
+Exec=redragon-bm2995
+Icon=io.github.khammada.RedragonBm2995
+Terminal=false
+Categories=Settings;HardwareSettings;GTK;
+Keywords=mouse;redragon;dpi;rgb;buttons;
+StartupNotify=true
